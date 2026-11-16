@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "783476336408",
+    "project_id": "invernaderoiot-6cf60",
+    "storage_bucket": "invernaderoiot-6cf60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783476336408:android:5061e91fb809e188a4206d",
+        "android_client_info": {
+          "package_name": "com.example.invernaderoiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwrACo0qmjC4JQpI39F_QYomtRvU06YF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
